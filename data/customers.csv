@@ -1,0 +1,31 @@
+customer_id,gender,tenure_months,contract,payment_method,monthly_charges,churn
+C001,Female,1,Month-to-month,Electronic check,90,Yes
+C002,Male,2,Month-to-month,Electronic check,85,Yes
+C003,Female,3,Month-to-month,Electronic check,95,Yes
+C004,Male,4,Month-to-month,Electronic check,80,Yes
+C005,Female,5,Month-to-month,Electronic check,88,Yes
+C006,Male,6,Month-to-month,Electronic check,92,Yes
+C007,Female,8,Month-to-month,Electronic check,75,Yes
+C008,Male,10,Month-to-month,Mailed check,99,Yes
+C009,Female,12,Month-to-month,Mailed check,70,Yes
+C010,Male,14,Month-to-month,Credit card,65,No
+C011,Female,18,Month-to-month,Credit card,60,No
+C012,Male,20,Month-to-month,Bank transfer,70,No
+C013,Female,24,Month-to-month,Bank transfer,55,No
+C014,Male,30,Month-to-month,Credit card,62,No
+C015,Female,36,Month-to-month,Bank transfer,58,No
+C016,Male,8,One year,Electronic check,85,Yes
+C017,Female,15,One year,Electronic check,78,Yes
+C018,Male,24,One year,Credit card,60,No
+C019,Female,30,One year,Bank transfer,55,No
+C020,Male,36,One year,Credit card,65,No
+C021,Female,42,One year,Bank transfer,50,No
+C022,Male,48,One year,Credit card,58,No
+C023,Female,54,One year,Bank transfer,52,No
+C024,Male,36,Two year,Bank transfer,45,No
+C025,Female,48,Two year,Credit card,50,No
+C026,Male,60,Two year,Bank transfer,55,No
+C027,Female,66,Two year,Credit card,48,No
+C028,Male,72,Two year,Bank transfer,52,No
+C029,Female,72,Two year,Credit card,60,No
+C030,Male,60,Two year,Mailed check,57,No
