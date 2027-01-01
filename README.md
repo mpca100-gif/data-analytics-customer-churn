@@ -55,3 +55,11 @@ data-analytics-customer-churn/
 ## What I learnt
 
 Churn-rate calculation, segment analysis with `groupby`, tenure banding with `pd.cut`, comparing churned versus retained customers, and turning analysis into business recommendations.
+
+## Output files
+
+Running `python churn_analysis.py` creates an `output/` folder containing:
+
+- `churned_vs_retained.csv` - average tenure and monthly charges for churned vs retained customers
+- `churn_by_contract.csv`, `churn_by_payment_method.csv`, `churn_by_tenure_band.csv` and `churn_by_gender.csv` - customer counts, churned counts and churn rate for each segment
+- `churn_by_contract.png` - bar chart of churn rate by contract type (created when matplotlib is available)
